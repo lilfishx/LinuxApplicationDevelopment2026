@@ -1,0 +1,90 @@
+# Russian translations for  08_I18n package.
+# Copyright (C) 2026 THE  08_I18n'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the  08_I18n package.
+# fish <nikita.skic@solidlab.ru>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version:  08_I18n\n"
+"Report-Msgid-Bugs-To: report@example.com\n"
+"POT-Creation-Date: 2026-11-30 20:16+0300\n"
+"PO-Revision-Date: 2026-11-08 17:01+0300\n"
+"Last-Translator: fish <nikita.skic@solidlab.ru>\n"
+"Language-Team: Russian <gnu@d07.ru>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/guess.c:86
+msgid "Use roman numerals instead of decimal numbers"
+msgstr "Используйте римские цифры вместо десятичных чисел"
+
+#: src/guess.c:123
+msgid ""
+"Guess a number from 1 to 100 by bisection.\vPick a number and answer \"Yes\" "
+"or \"No\" to each question. The program finds your number in seven questions."
+msgstr ""
+"Угадывание числа от 1 до 100 методом половинного деления. \vЗагадайте число "
+"и ответьте \"Да\" или \"Нет\" на каждый вопрос. Программа угадается ваше "
+"число через 7 вопросов."
+
+#: src/guess.c:197
+#, c-format
+msgid "Error setting locale.\n"
+msgstr "Ошибка при установке локали.\n"
+
+#: src/guess.c:201
+#, c-format
+msgid "Error binding text domain.\n"
+msgstr "Ошибка привязки текстового домена.\n"
+
+#: src/guess.c:205
+#, c-format
+msgid "Error setting text domain.\n"
+msgstr "Ошибка при установке текстового домена.\n"
+
+#: src/guess.c:210
+#, c-format
+msgid "Error parsing args.\n"
+msgstr "Ошибка парсинга аргументов.\n"
+
+#: src/guess.c:214
+#, c-format
+msgid "Pick a number from %s to %s\n"
+msgstr "Загадайте число от %s до %s\n"
+
+#: src/guess.c:219
+#, c-format
+msgid "Is picked number greater then %s\n"
+msgstr "Выбранное число больше чем %s\n"
+
+#: src/guess.c:223
+#, c-format
+msgid "Stream ended: EOF reached with no data read.\n"
+msgstr "Встречен символ конца файла.\n"
+
+#: src/guess.c:227
+#, c-format
+msgid "An input error occurred.\n"
+msgstr "Произошла ошибка ввода.\n"
+
+#: src/guess.c:231
+msgid "Yes\n"
+msgstr "Да\n"
+
+#: src/guess.c:233
+msgid "No\n"
+msgstr "Нет\n"
+
+#: src/guess.c:236
+#, c-format
+msgid "Please answer 'Yes' or 'No'\n"
+msgstr "Пожалуйста ответьте 'Да' или 'Нет'\n"
+
+#: src/guess.c:240
+#, c-format
+msgid "You picked %s\n"
+msgstr "Вы загадали %s\n"
